@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="林一的数字手记：一个 AI Builder 的作品、文章与近况。">
+  <meta name="theme-color" content="#f5f4ed">
+  <title>林一的数字手记 · YI LIN</title>
+  <link rel="canonical" href="https://yi-lin-site.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="林一的数字手记">
+  <meta property="og:title" content="林一的数字手记 · YI LIN">
+  <meta property="og:description" content="把好奇心，做成能被使用的东西。">
+  <meta property="og:url" content="https://yi-lin-site.vercel.app/">
+  <meta property="og:image" content="https://yi-lin-site.vercel.app/assets/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="林一的数字手记 · YI LIN">
+  <meta name="twitter:description" content="把好奇心，做成能被使用的东西。">
+  <meta name="twitter:image" content="https://yi-lin-site.vercel.app/assets/og-cover.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23171813'/%3E%3Cpath d='M18 18h10v22c0 4 2 6 6 6 1 0 3 0 4-1v7c-2 1-4 1-6 1-9 0-14-4-14-13V18Zm22 0h7v36h-7V18Z' fill='%23d8f04c'/%3E%3C/svg%3E">
+  <link rel="alternate" type="application/rss+xml" title="林一的数字手记" href="rss.xml">
+  <link rel="preload" as="image" href="assets/avatar-follow/poster.webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="avatar-follow.js"></script>
+  <script defer src="avatar-look.js"></script>
+  <script defer src="app.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"林一的数字手记","url":"https://yi-lin-site.vercel.app/","inLanguage":"zh-CN","author":{"@type":"Person","name":"林一"}}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <svg class="svg-defs" aria-hidden="true">
+    <symbol id="icon-github" viewBox="0 0 24 24">
+      <path d="M12 .7a11.3 11.3 0 0 0-3.6 22c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.2 1.9 1.2 1.1 1.9 2.9 1.4 3.6 1.1.1-.8.4-1.4.8-1.7-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.3 11.3 0 0 0 12 .7Z"/>
+    </symbol>
+    <symbol id="icon-x" viewBox="0 0 24 24">
+      <path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.2l7.3-8.3L1.2 2h6.5l4.4 5.9L18.9 2Zm-1.1 18h1.7L6.1 3.7H4.3L17.8 20Z"/>
+    </symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24">
+      <path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1.4 2L12 12.8 19.6 7H4.4ZM4 17h16V9.2l-7.4 5.6a1 1 0 0 1-1.2 0L4 9.2V17Z"/>
+    </symbol>
+    <symbol id="icon-rss" viewBox="0 0 24 24">
+      <path d="M5 3a16 16 0 0 1 16 16h-3A13 13 0 0 0 5 6V3Zm0 6a10 10 0 0 1 10 10h-3A7 7 0 0 0 5 12V9Zm3 8a2 2 0 1 1 0 4 2 2 0 0 1 0-4Z"/>
+    </symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24">
+      <path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="返回首页">
+      <span class="brand-mark">YI</span>
+      <span class="brand-copy">林一的数字手记<small>YI LIN / BUILDER</small></span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="#top" data-nav="top">关于</a>
+      <a href="#projects" data-nav="projects">项目</a>
+      <a href="#writing" data-nav="writing">文章</a>
+      <a href="#tools" data-nav="tools">工具</a>
+      <a href="#now" data-nav="now">近况</a>
+    </nav>
+    <div class="header-actions">
+      <a class="subscribe" href="rss.xml">
+        <svg aria-hidden="true"><use href="#icon-rss"></use></svg>
+        订阅
+      </a>
+      <button class="theme-toggle" type="button" aria-label="切换深色模式" aria-pressed="false">
+        <span class="theme-sun" aria-hidden="true">☀</span>
+        <span class="theme-moon" aria-hidden="true">☾</span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="side-rail" aria-label="章节导航">
+    <a href="#top" data-section="top"><span>关于</span><i></i></a>
+    <a href="#works" data-section="works"><span>作品</span><i></i></a>
+    <a href="#projects" data-section="projects"><span>项目</span><i></i></a>
+    <a href="#writing" data-section="writing"><span>文章</span><i></i></a>
+    <a href="#tools" data-section="tools"><span>工具</span><i></i></a>
+    <a href="#skills" data-section="skills"><span>Skill</span><i></i></a>
+    <a href="#now" data-section="now"><span>近况</span><i></i></a>
+  </nav>
+
+  <main id="main">
+    <section class="hero shell" id="top">
+      <div class="hero-copy">
+        <div class="identity-row">
+          <div class="avatar avatar-live avatar-photo" data-avatar-follow role="img" aria-label="林一的卡通头像，会跟随鼠标转动">
+            <div class="avatar-stage" aria-hidden="true">
+              <img class="avatar-follow-image" src="assets/avatar-follow/poster.webp" alt="" fetchpriority="high" decoding="async" draggable="false">
+            </div>
+            <i>available for good ideas</i>
+          </div>
+          <div class="identity-name">
+            <p class="eyebrow">PERSONAL SITE OF</p>
+            <h1>林一的<br>数字手记</h1>
+            <p class="signature">YI LIN</p>
+          </div>
+          <div class="socials" aria-label="社交链接">
+            <a class="icon-btn" href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub"><svg><use href="#icon-github"></use></svg></a>
+            <a class="icon-btn" href="https://x.com/" target="_blank" rel="noreferrer" aria-label="X"><svg><use href="#icon-x"></use></svg></a>
+            <a class="icon-btn" href="mailto:hello@example.com" aria-label="Email"><svg><use href="#icon-mail"></use></svg></a>
+            <a class="icon-btn" href="rss.xml" aria-label="RSS"><svg><use href="#icon-rss"></use></svg></a>
+          </div>
+        </div>
+
+        <div class="hero-rule" aria-hidden="true"></div>
+
+        <h2 class="tagline">把好奇心，<br><mark>做成能被使用的东西。</mark></h2>
+        <p class="bio">你好，我是林一，一个在 AI 与产品之间来回穿梭的 builder。喜欢把复杂的想法做成简单、好用、有一点趣味的工具，也记录一路上的观察和踩坑。</p>
+
+        <div class="chip-row" aria-label="关注方向">
+          <span>AI 产品</span>
+          <span>独立开发</span>
+          <span>写作</span>
+          <span>设计</span>
+        </div>
+      </div>
+
+      <div class="hero-picks">
+        <div class="pick-stage" id="pick-stage">
+          <article class="pick-card is-active" data-pick>
+            <div class="pick-meta"><span class="tag">#效率</span><span class="pick-count">01 / 04</span></div>
+            <h3>日程折叠</h3>
+            <p>把散落在聊天、邮件和日历里的待办，自动折叠成一张今天的行动清单。</p>
+            <div class="mini-app mini-calendar" aria-hidden="true">
+              <div class="mini-bar"><span></span><span></span><span></span><b>today</b></div>
+              <div class="mini-date">12<span>THU</span></div>
+              <div class="mini-tasks">
+                <i>09:30&nbsp;&nbsp;把方案发给团队</i>
+                <i>14:00&nbsp;&nbsp;和设计师对齐</i>
+                <i>18:30&nbsp;&nbsp;去江边走一走</i>
+              </div>
+              <div class="mini-check">3 / 7 done</div>
+            </div>
+            <div class="pick-footer"><span>side project</span><a href="#projects">看项目拆解 <svg><use href="#icon-arrow"></use></svg></a></div>
+          </article>
+          <article class="pick-card" data-pick>
+            <div class="pick-meta"><span class="tag tag-blue">#城市</span><span class="pick-count">02 / 04</span></div>
+            <h3>城市漫游</h3>
+            <p>不追景点，用一条散步路线认识一座城市。给每次出发留一点偶然。</p>
+            <div class="mini-app mini-map" aria-hidden="true">
+              <div class="map-grid"></div>
+              <span class="map-pin pin-a">A</span><span class="map-pin pin-b">B</span><span class="map-pin pin-c">C</span>
+              <svg viewBox="0 0 300 180" preserveAspectRatio="none"><path d="M22 140 C70 112, 76 58, 132 74 S210 148, 278 48" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 6"/></svg>
+              <div class="map-caption">一条没有 KPI 的路线</div>
+            </div>
+            <div class="pick-footer"><span>weekend build</span><a href="#projects">看项目拆解 <svg><use href="#icon-arrow"></use></svg></a></div>
+          </article>
+          <article class="pick-card" data-pick>
+            <div class="pick-meta"><span class="tag tag-purple">#工具</span><span class="pick-count">03 / 04</span></div>
+            <h3>灵感收集器</h3>
+            <p>把随手记下的句子、截图和链接，整理成一张会呼吸的灵感地图。</p>
+            <div class="mini-app mini-notes" aria-hidden="true">
+              <div class="note note-a">“先让它跑起来，<br>再让它变漂亮。”</div>
+              <div class="note note-b">读书 / 电影 / 散步</div>
+              <div class="note note-c">Ctrl + K 捕捉灵感</div>
+              <div class="note-orb"></div>
+            </div>
+            <div class="pick-footer"><span>experiment</span><a href="#projects">看项目拆解 <svg><use href="#icon-arrow"></use></svg></a></div>
+          </article>
+          <article class="pick-card" data-pick>
+            <div class="pick-meta"><span class="tag tag-orange">#设计</span><span class="pick-count">04 / 04</span></div>
+            <h3>字体实验室</h3>
+            <p>用一个下午，把中文标题的粗粝感和西文字体的呼吸感放在一起。</p>
+            <div class="mini-app mini-type" aria-hidden="true">
+              <span class="type-a">Aa</span>
+              <span class="type-b">字里行间</span>
+              <span class="type-c">Typography is a<br>way of thinking.</span>
+            </div>
+            <div class="pick-footer"><span>visual study</span><a href="#projects">看项目拆解 <svg><use href="#icon-arrow"></use></svg></a></div>
+          </article>
+        </div>
+        <div class="pick-controls">
+          <span id="pick-current">01</span>
+          <div class="pick-dots" role="tablist" aria-label="精选项目切换">
+            <button class="is-active" type="button" role="tab" aria-selected="true" aria-label="第 1 个项目"></button>
+            <button type="button" role="tab" aria-selected="false" aria-label="第 2 个项目"></button>
+            <button type="button" role="tab" aria-selected="false" aria-label="第 3 个项目"></button>
+            <button type="button" role="tab" aria-selected="false" aria-label="第 4 个项目"></button>
+          </div>
+          <span class="pick-total">/ 04</span>
+          <button class="pick-next" type="button" aria-label="下一个项目">↗</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="works">
+      <div class="section-heading">
+        <p class="eyebrow">WORKS</p>
+        <h2>作品</h2>
+      </div>
+      <div class="stats-grid">
+        <a class="stat-card" href="#projects">
+          <strong class="count" data-count="4">4</strong><span>个项目</span>
+          <div class="mosaic mosaic-a" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <p>拾光 · 城市漫游 · 灵感收集器 · 字体实验室</p>
+        </a>
+        <a class="stat-card" href="#tools">
+          <strong class="count" data-count="3">3</strong><span>个工具</span>
+          <div class="mosaic mosaic-b" aria-hidden="true"><i></i><i></i><i></i></div>
+          <p>快捷键面板 · 文章剪藏 · 桌面计时器</p>
+        </a>
+        <a class="stat-card" href="#writing">
+          <strong class="count" data-count="12">12</strong><span>篇笔记</span>
+          <div class="mosaic mosaic-c" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <p>产品、AI、设计和一些没有分类的想法</p>
+        </a>
+        <a class="stat-card" href="#now">
+          <strong class="count" data-count="6">6</strong><span>年经验</span>
+          <div class="mosaic mosaic-d" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <p>从写代码，到做产品，再到把想法做出来</p>
+        </a>
+      </div>
+      <div class="contrib-panel">
+        <div class="contrib-head">
+          <div><strong class="count" data-count="1284">1,284</strong><span>次持续创造</span></div>
+          <p>过去一年 · 每个小格都是一次推进</p>
+        </div>
+        <div class="contrib-wrap">
+          <div class="contrib-months" aria-hidden="true"><span>12月</span><span>2月</span><span>4月</span><span>6月</span><span>8月</span><span>10月</span></div>
+          <div class="contrib-body">
+            <div class="contrib-days" aria-hidden="true"><span>一</span><span>三</span><span>五</span></div>
+            <div class="contrib-grid" id="contrib-grid" aria-label="GitHub 风格贡献图（示意图）"></div>
+          </div>
+          <div class="contrib-legend" aria-hidden="true"><span>少</span><i></i><i></i><i></i><i></i><i></i><span>多</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="projects">
+      <div class="section-heading section-heading--row">
+        <div><p class="eyebrow">PROJECTS</p><h2>项目</h2></div>
+        <p class="section-note">把想法做成可以打开、可以使用的页面。</p>
+      </div>
+
+      <article class="project-card project-card--large">
+        <div class="project-top">
+          <div><span class="tag">#效率</span><h3>拾光</h3></div>
+          <div class="project-links">
+            <a href="#writing" aria-label="阅读拾光项目说明">说明</a>
+            <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="在 GitHub 查看拾光"><svg><use href="#icon-github"></use></svg></a>
+          </div>
+        </div>
+        <div class="project-layout">
+          <div class="project-copy">
+            <h4>信息的尽头，应该是一次行动。</h4>
+            <p>每天被推送、群聊和收藏夹淹没。拾光把不同来源的信息按事件聚合，再压缩成一张可以行动的小卡片：值得看什么、为什么值得看、下一步做什么。</p>
+            <p>这是一个周末开始的项目，从信息抓取、摘要、去重到界面，都由我一个人完成。</p>
+            <div class="metric-row">
+              <span><b>120+</b>信源</span>
+              <span><b>1,200</b>条 / 天</span>
+              <span><b>15 min</b>更新</span>
+            </div>
+          </div>
+          <div class="project-visual" aria-hidden="true">
+            <div class="mock-browser">
+              <div class="mock-browser-top"><i></i><i></i><i></i><span>shiguang.app</span><b>⌘ K</b></div>
+              <div class="mock-feed">
+                <div class="mock-sidebar"><b>拾光</b><span>Today</span><span>Saved</span><span>Notes</span><i></i><i></i><i></i></div>
+                <div class="mock-content">
+                  <div class="mock-date">12.04 <em>今日 19 条精选</em></div>
+                  <div class="mock-story"><small>09:12 · PRODUCT</small><strong>把复杂留给系统，把简单留给用户</strong><span>一键把收藏变成待办 →</span></div>
+                  <div class="mock-story"><small>11:48 · AI</small><strong>当工具开始理解上下文</strong><span>为什么“记忆”比“能力”更难做 →</span></div>
+                  <div class="mock-story"><small>15:30 · DESIGN</small><strong>界面不需要解释自己</strong><span>删掉三个按钮之后 →</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card project-card--compact">
+        <div class="project-top">
+          <div><span class="tag tag-blue">#城市</span><h3>城市漫游</h3></div>
+          <div class="project-links"><a href="#now">记录</a><a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="在 GitHub 查看城市漫游"><svg><use href="#icon-github"></use></svg></a></div>
+        </div>
+        <div class="compact-layout">
+          <div class="project-copy">
+            <h4>不追景点，去认识一条街。</h4>
+            <p>根据时间、天气和步行距离，生成一条没有 KPI 的城市散步路线。它不告诉你“必须去”，只给你一个出发的借口。</p>
+            <div class="metric-row"><span><b>36</b>条路线</span><span><b>4</b>座城市</span></div>
+          </div>
+          <div class="route-visual" aria-hidden="true">
+            <div class="route-lines"></div><span class="route-dot d1"></span><span class="route-dot d2"></span><span class="route-dot d3"></span><span class="route-label l1">起点</span><span class="route-label l2">转角咖啡</span><span class="route-label l3">江边</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section shell" id="writing">
+      <div class="section-heading section-heading--row">
+        <div><p class="eyebrow">ARTICLES</p><h2>文章</h2></div>
+        <a class="text-link" href="rss.xml">RSS 订阅 <svg><use href="#icon-arrow"></use></svg></a>
+      </div>
+      <div class="writing-grid">
+        <div class="article-list">
+          <a class="article-row" href="article.html">
+            <span class="article-thumb thumb-a" aria-hidden="true">01</span>
+            <span class="article-main"><strong>从今天开始，做一个自己的网站</strong><small>为什么在平台之外，我还需要一块自己的地。</small><time datetime="2026-11-03">2026-11-03 · 4 min</time></span>
+            <svg><use href="#icon-arrow"></use></svg>
+          </a>
+          <a class="article-row" href="article.html">
+            <span class="article-thumb thumb-b" aria-hidden="true">AI</span>
+            <span class="article-main"><strong>AI 产品经理的“手感”从哪里来</strong><small>不是模型参数，是一次次真实的用户对话。</small><time datetime="2026-10-18">2026-10-18 · 6 min</time></span>
+            <svg><use href="#icon-arrow"></use></svg>
+          </a>
+          <a class="article-row" href="article.html">
+            <span class="article-thumb thumb-c" aria-hidden="true">Aa</span>
+            <span class="article-main"><strong>我用一个周末，重做了自己的首页</strong><small>从“像别人”到“像我”，中间隔着很多次删除。</small><time datetime="2026-09-26">2026-09-26 · 5 min</time></span>
+            <svg><use href="#icon-arrow"></use></svg>
+          </a>
+          <a class="article-row" href="article.html">
+            <span class="article-thumb thumb-d" aria-hidden="true">06</span>
+            <span class="article-main"><strong>那些没有被做完的项目，教会了我什么</strong><small>关于完成、放弃，以及什么时候该继续。</small><time datetime="2026-08-12">2026-08-12 · 7 min</time></span>
+            <svg><use href="#icon-arrow"></use></svg>
+          </a>
+        </div>
+
+        <aside class="thoughts" aria-labelledby="thoughts-title">
+          <div class="thoughts-head"><span id="thoughts-title">THOUGHTS</span><span>随手记</span></div>
+          <div class="thought-item">
+            <span class="thought-dot"></span><time datetime="2026-11-28">2026-11-28</time>
+            <h3>好工具的尽头，是让人忘记工具。</h3>
+            <p>如果一个产品需要先看完教程才能用，它大概还没有想清楚。</p>
+          </div>
+          <div class="thought-item">
+            <span class="thought-dot"></span><time datetime="2026-11-09">2026-11-09</time>
+            <h3>做产品像整理房间。</h3>
+            <p>不是把所有东西都藏起来，而是让每件东西都有一个自然的位置。</p>
+          </div>
+          <div class="thought-item">
+            <span class="thought-dot"></span><time datetime="2026-10-21">2026-10-21</time>
+            <h3>保持一点笨拙。</h3>
+            <p>太熟练会让人跳过好奇，而好奇才是所有好问题的起点。</p>
+          </div>
+          <a class="thought-more" href="article.html">继续读 <span>→</span></a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section shell" id="tools">
+      <div class="section-heading section-heading--row">
+        <div><p class="eyebrow">TOOLS</p><h2>工具</h2></div>
+        <p class="section-note">给自己做的小工具，顺便开源。</p>
+      </div>
+      <div class="terminal-card">
+        <div class="terminal-list" role="tablist" aria-label="工具列表">
+          <button class="terminal-item is-active" type="button" role="tab" aria-selected="true"><small>01</small><strong>quick-panel</strong><span>把所有常用动作收进一个快捷键面板。</span></button>
+          <button class="terminal-item" type="button" role="tab" aria-selected="false"><small>02</small><strong>clip-note</strong><span>剪藏网页、图片和句子，自动整理成知识卡片。</span></button>
+          <button class="terminal-item" type="button" role="tab" aria-selected="false"><small>03</small><strong>focus-timer</strong><span>一个安静、克制、没有社交功能的番茄钟。</span></button>
+        </div>
+        <div class="terminal-detail" role="tabpanel" aria-label="当前工具详情">
+          <div class="terminal-head"><span class="terminal-dots"><i></i><i></i><i></i></span><span>~/tools — zsh</span><span class="terminal-status">● local</span></div>
+          <div class="terminal-body">
+            <p><span class="prompt">$</span> cat quick-panel</p>
+            <div class="code-block"><span>01</span><code>按下 ⌘ + K，做什么都可以更快一点。</code><span>02</span><code>一个为“刚刚想到”而存在的入口。</code><span>03</span><code>Swift · macOS · MIT</code></div>
+            <div class="notification-demo"><span class="notification-icon">⌘</span><p><b>面板已就绪</b><br>你可以随时开始。</p></div>
+            <p class="terminal-muted">— 给每天开很多窗口的人</p>
+          </div>
+          <div class="terminal-foot"><div class="chip-row"><span>★ 42</span><span>MIT</span><span>Swift</span></div><a href="https://github.com/" target="_blank" rel="noreferrer">在 GitHub 打开 <svg><use href="#icon-arrow"></use></svg></a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="skills">
+      <div class="section-heading section-heading--row">
+        <div><p class="eyebrow">SKILLS</p><h2>Skill</h2></div>
+        <p class="section-note">把经验写成可复用的方法。</p>
+      </div>
+      <div class="skill-scroller">
+        <article class="skill-card">
+          <span class="tag tag-purple">METHOD</span><h3>from-idea-to-ship</h3>
+          <p>从一个模糊的想法，到能上线验收的最小产品。拆需求、画流程、做原型，最后留下可以复用的文档。</p>
+          <div class="skill-meta"><span>8 个步骤</span><span>可复用模板</span></div>
+          <a href="article.html">查看方法 <svg><use href="#icon-arrow"></use></svg></a>
+        </article>
+        <article class="skill-card">
+          <span class="tag tag-blue">RESEARCH</span><h3>deep-reading</h3>
+          <p>面对一个陌生领域，先找一手资料，再写一份能支撑决策的阅读报告。每个结论都留下来源。</p>
+          <div class="skill-meta"><span>调研框架</span><span>来源管理</span></div>
+          <a href="article.html">查看方法 <svg><use href="#icon-arrow"></use></svg></a>
+        </article>
+        <article class="skill-card">
+          <span class="tag tag-orange">WRITING</span><h3>clear-writing</h3>
+          <p>把复杂的事情说清楚：先让读者愿意读，再让他读得懂，最后让他知道下一步做什么。</p>
+          <div class="skill-meta"><span>结构模板</span><span>修改清单</span></div>
+          <a href="article.html">查看方法 <svg><use href="#icon-arrow"></use></svg></a>
+        </article>
+        <article class="skill-card">
+          <span class="tag">DESIGN</span><h3>visual-notes</h3>
+          <p>用图像整理思路：卡片、流程图、手绘草图，让抽象的关系变成能一眼看懂的结构。</p>
+          <div class="skill-meta"><span>视觉语法</span><span>组件库</span></div>
+          <a href="article.html">查看方法 <svg><use href="#icon-arrow"></use></svg></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shell" id="now">
+      <div class="section-heading"><p class="eyebrow">NOW</p><h2>近况</h2></div>
+      <div class="now-grid">
+        <div class="contact-card">
+          <div class="contact-head"><div class="avatar avatar--small avatar-photo" aria-hidden="true"><img src="assets/avatar-follow/poster.webp" alt=""></div><div><strong>林一的数字手记</strong><span>YI LIN</span></div></div>
+          <p class="contact-copy">想聊产品、AI 或一个还没想清楚的点子，欢迎来信。</p>
+          <button class="copy-email" type="button" data-copy="hello@example.com"><span>hello@example.com</span><b>复制</b></button>
+          <div class="contact-socials"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a><a href="https://x.com/" target="_blank" rel="noreferrer">X</a><a href="rss.xml">RSS</a></div>
+        </div>
+        <div class="status-card">
+          <div class="status-item"><span class="status-pill status-doing">进行中</span><p>个人网站重构：把“像别人”改成“像我”</p></div>
+          <div class="status-item"><span class="status-pill status-doing">进行中</span><p>拾光：把信息筛选做得更安静、更准确</p></div>
+          <div class="status-item"><span class="status-pill status-doing">进行中</span><p>每周写一篇产品与 AI 的观察笔记</p></div>
+          <div class="status-item"><span class="status-pill status-like">感兴趣</span><p>AI × 城市漫游：让路线有自己的脾气</p></div>
+          <div class="status-item"><span class="status-pill status-like">感兴趣</span><p>中文排版、字体与个人表达</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <div class="footer-top"><span>保持好奇，保持创造。</span><a href="#top">回到顶部 ↑</a></div>
+    <div class="footer-wordmark" aria-hidden="true">YI LIN</div>
+    <div class="footer-bottom"><span>© <span id="year">2026</span> YI LIN</span><span>Built with curiosity &amp; too much coffee.</span></div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,8 @@
+reference/
+.git/
+.DS_Store
+*.mp4
+*.mov
+*.zip
+preview-*.png
+

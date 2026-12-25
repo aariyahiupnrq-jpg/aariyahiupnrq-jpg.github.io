@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="为什么在平台之外，我还需要一块自己的地。">
+  <meta name="theme-color" content="#f5f4ed">
+  <title>从今天开始，做一个自己的网站 · 林一的数字手记</title>
+  <link rel="canonical" href="https://yi-lin-site.vercel.app/article.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="林一的数字手记">
+  <meta property="og:title" content="从今天开始，做一个自己的网站">
+  <meta property="og:description" content="为什么在平台之外，我还需要一块自己的地。">
+  <meta property="og:url" content="https://yi-lin-site.vercel.app/article.html">
+  <meta property="og:image" content="https://yi-lin-site.vercel.app/assets/og-cover.png">
+  <meta property="article:published_time" content="2026-11-03T08:00:00+08:00">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23171813'/%3E%3Cpath d='M18 18h10v22c0 4 2 6 6 6 1 0 3 0 4-1v7c-2 1-4 1-6 1-9 0-14-4-14-13V18Zm22 0h7v36h-7V18Z' fill='%23d8f04c'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="avatar-look.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body class="article-page">
+  <a class="skip-link" href="#article">跳到正文</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <svg class="svg-defs" aria-hidden="true">
+    <symbol id="icon-github" viewBox="0 0 24 24"><path d="M12 .7a11.3 11.3 0 0 0-3.6 22c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.2 1.9 1.2 1.1 1.9 2.9 1.4 3.6 1.1.1-.8.4-1.4.8-1.7-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.3 11.3 0 0 0 12 .7Z"/></symbol>
+    <symbol id="icon-x" viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.2l7.3-8.3L1.2 2h6.5l4.4 5.9L18.9 2Zm-1.1 18h1.7L6.1 3.7H4.3L17.8 20Z"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1.4 2L12 12.8 19.6 7H4.4ZM4 17h16V9.2l-7.4 5.6a1 1 0 0 1-1.2 0L4 9.2V17Z"/></symbol>
+    <symbol id="icon-rss" viewBox="0 0 24 24"><path d="M5 3a16 16 0 0 1 16 16h-3A13 13 0 0 0 5 6V3Zm0 6a10 10 0 0 1 10 10h-3A7 7 0 0 0 5 12V9Zm3 8a2 2 0 1 1 0 4 2 2 0 0 1 0-4Z"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="返回首页"><span class="brand-mark">YI</span><span class="brand-copy">林一的数字手记<small>YI LIN / BUILDER</small></span></a>
+    <nav class="main-nav" aria-label="主导航"><a href="index.html#top">关于</a><a href="index.html#projects">项目</a><a href="index.html#writing" class="is-active">文章</a><a href="index.html#tools">工具</a><a href="index.html#now">近况</a></nav>
+    <div class="header-actions"><a class="subscribe" href="rss.xml"><svg aria-hidden="true"><use href="#icon-rss"></use></svg>订阅</a><button class="theme-toggle" type="button" aria-label="切换深色模式" aria-pressed="false"><span class="theme-sun" aria-hidden="true">☀</span><span class="theme-moon" aria-hidden="true">☾</span></button></div>
+  </header>
+
+  <main class="article-shell" id="article">
+    <a class="article-back" href="index.html#writing">← 返回文章列表</a>
+    <header class="article-header">
+      <p class="eyebrow">ESSAY · 2026-11-03</p>
+      <h1>从今天开始，<br>做一个自己的网站。</h1>
+      <p class="article-deck">为什么在平台之外，我还需要一块自己的地。</p>
+      <div class="article-byline"><span class="avatar avatar--tiny avatar-photo" aria-hidden="true"><img src="assets/avatar-follow/poster.webp" alt=""></span><span>林一</span><span>4 分钟阅读</span></div>
+    </header>
+
+    <div class="article-cover" aria-hidden="true"><span>MAKE<br>YOUR<br>OWN<br>CORNER.</span><i></i></div>
+
+    <div class="article-content">
+      <p class="lead">最近做了一件很小、但让我很满足的事：把自己的首页重新写了一遍。没有模板，没有“快速建站”，只是从一张空白页面开始，决定每一个字放在哪里。</p>
+
+      <p>起因很简单。我在很多平台都有账号：公众号、小红书、X、即刻。每个平台都有自己的表达方式，也都有自己的限制。久而久之，我发现一个奇怪的现象：我写了很多东西，但它们没有真正属于我。</p>
+
+      <h2>平台给你流量，也给不了你形状</h2>
+      <p>平台擅长把内容送到更多人面前，却不擅长解释“你是谁”。它会把你的文章排成一条时间线，把你的项目塞进同一个卡片，把你的自我介绍压缩成两行简介。对读者来说，这些信息是够的；对你来说，它们不够。</p>
+      <p>个人网站最大的价值，不是多一个入口，而是你能决定这些入口怎么被看见。你可以把项目、文章、正在做的事和一点无关紧要的偏好放在同一张桌子上，让它们彼此解释。</p>
+
+      <blockquote>网站不是简历的延长线。它更像一个房间：别人走进来，能知道你最近在想什么。</blockquote>
+
+      <h2>我的做法：先决定“不做什么”</h2>
+      <p>第一版首页，我加了很多东西：动态、粒子、自动播放的视频、复杂的滚动动画。看起来挺热闹，但我自己不愿意读第二遍。后来我删掉了大半，只留下三个问题：</p>
+      <ol>
+        <li><strong>我是谁？</strong> 一句话，最好能让人记住一个具体的兴趣。</li>
+        <li><strong>我做过什么？</strong> 不按时间，而按“值得被看见”的顺序。</li>
+        <li><strong>怎么找到我？</strong> 一个邮箱，一个订阅入口，几个我真的会看的平台。</li>
+      </ol>
+      <p>这三个问题决定了页面的结构。其他的东西——配色、动效、字体——都只是让这些问题更容易被读进去。</p>
+
+      <h2>从一张纸开始，而不是从代码开始</h2>
+      <p>真正开始写代码前，我先在纸上画了六块区域：导航、自我介绍、精选项目、作品数据、文章和近况。然后在每块区域旁边写下“读者看完应该知道什么”。这个动作很笨，但非常有效。它让我在写 CSS 的时候，不用一边做设计决定，一边做内容决定。</p>
+      <p>如果你也想做一个自己的网站，我建议先不要打开任何建站工具。拿一张纸，写下你希望别人离开时记住的三件事。然后再去找模板，或者写第一行代码。</p>
+
+      <h2>最后，允许它慢慢长出来</h2>
+      <p>我的网站现在也不完美。移动端的某些间距还有点紧，项目卡片的文案也不够准确。但我知道它会继续变。个人网站最好的状态，不是一个“完成品”，而是一个能反映你最近状态的容器。</p>
+      <p>所以，先发一版吧。哪怕只有一页，哪怕只有一句话。做完之后你会发现，拥有一个自己的角落，本身就是一种很具体的自由。</p>
+    </div>
+
+    <footer class="article-footer">
+      <div><span>谢谢你读到这里。</span><a href="index.html#writing">再看一篇 <svg><use href="#icon-arrow"></use></svg></a></div>
+      <div class="article-tags"><span>个人网站</span><span>写作</span><span>独立开发</span></div>
+    </footer>
+  </main>
+
+  <footer class="site-footer shell">
+    <div class="footer-top"><span>保持好奇，保持创造。</span><a href="index.html#top">回到首页 ↑</a></div>
+    <div class="footer-wordmark" aria-hidden="true">YI LIN</div>
+    <div class="footer-bottom"><span>© <span id="year">2026</span> YI LIN</span><span>Built with curiosity &amp; too much coffee.</span></div>
+  </footer>
+</body>
+</html>
